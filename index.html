@@ -3,28 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>پورتفولیو شخصی</title>
+    <title>پورتفولیو محمد نظیف | متخصص ۳ بعدی و گرافیک</title>
     <style>
-        body { font-family: Tahoma, sans-serif; background-color: #1a1a1a; color: white; text-align: center; padding: 50px; }
-        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 20px; }
-        .project-card { background: #333; padding: 15px; border-radius: 10px; transition: 0.3s; }
-        .project-card:hover { transform: scale(1.05); }
-        img { width: 100%; border-radius: 5px; }
-        h1 { color: #00adb5; }
+        :root { --main-color: #00adb5; --bg-dark: #121212; --card-bg: #1e1e1e; }
+        body { background-color: var(--bg-dark); color: white; font-family: Tahoma, sans-serif; margin: 0; text-align: center; }
+        header { padding: 80px 20px; background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://via.placeholder.com/1920x1080'); background-size: cover; border-bottom: 3px solid var(--main-color); }
+        .container { max-width: 1100px; margin: auto; padding: 40px 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: var(--card-bg); border-radius: 15px; overflow: hidden; transition: 0.3s; border: 1px solid #333; }
+        .card:hover { transform: translateY(-10px); border-color: var(--main-color); }
+        .card img { width: 100%; height: 220px; object-fit: cover; }
+        .card-content { padding: 20px; text-align: right; }
+        .tag { background: var(--main-color); color: black; padding: 3px 12px; border-radius: 5px; font-size: 12px; font-weight: bold; }
+        h1 { font-size: 2.5rem; color: white; margin: 0; }
+        .contact-btn { display: inline-block; margin-top: 20px; padding: 10px 25px; background: var(--main-color); color: black; text-decoration: none; border-radius: 5px; font-weight: bold; }
     </style>
 </head>
 <body>
 
-    <h1>به پورتفولیو من خوش آمدید</h1>
-    <p>متخصص ۳ بعدی، ریگینگ و موشن گرافیک</p>
+<header>
+    <h1>محمد نظیف</h1>
+    <p>طراح ۳ بعدی (Blender) | متخصص ریگینگ و موشن گرافیک</p>
+    <a href="mailto:your-email@example.com" class="contact-btn">ارتباط با من</a>
+</header>
 
-    <div class="gallery">
-        <div class="project-card">
-            <img src="https://via.placeholder.com/400x300" alt="پروژه ۱">
-            <h3>رندرینگ صنعتی</h3>
-            <p>توضیحات کوتاه پروژه در اینجا</p>
+<div class="container">
+    <h2 style="margin-bottom: 40px;">پروژه‌های منتخب</h2>
+    
+    <div class="grid">
+        <div class="card">
+            <img src="https://via.placeholder.com/400x300" alt="رندر صنعتی">
+            <div class="card-content">
+                <span class="tag">3D Rendering</span>
+                <h3>مدل‌سازی و رندرینگ صنعتی</h3>
+                <p>طراحی واقع‌گرایانه (Photorealistic) نمای خارجی و داخلی با استفاده از بلندر.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/400x300" alt="ریگینگ">
+            <div class="card-content">
+                <span class="tag">Rigging</span>
+                <h3>ریگینگ پیشرفته حیوانات</h3>
+                <p>ساخت ریگ‌های آماده برای انیمیشن و خروجی موتورهای بازی‌سازی.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/400x300" alt="تریلر">
+            <div class="card-content">
+                <span class="tag">Motion Graphics</span>
+                <h3>تریلر رونمایی (Jersey Reveal)</h3>
+                <p>ساخت ویدیوهای تبلیغاتی کوتاه و پرانرژی برای اینستاگرام و یوتیوب.</p>
+            </div>
         </div>
     </div>
+</div>
+
+<footer style="padding: 40px; background: #000; font-size: 14px;">
+    <p>تمامی حقوق برای محمد نظیف محفوظ است - ۲۰۲۶</p>
+</footer>
 
 </body>
 </html>
